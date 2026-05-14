@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
 ╔══════════════════════════════════════════════════════════════════════════╗
-║  🔥 𝑪𝑶𝑴𝑨𝑵𝑫𝑬𝑹 VPS BOT - VPS Control Panel (Lunes Host Style)                  ║
-║  # COMANDER_VPS_BOT                                                          ║
+║  🔥 Afroto� VPS BOT - VPS Control Panel (Lunes Host Style)                  ║
+║  # Afroto_VPS_BOT                                                          ║
 ╠══════════════════════════════════════════════════════════════════════════╣
 ║  - لوحة تحكم ويب (Flask) لإدارة VPS كاملة                                 ║
 ║  - تصميم مطابق لـ Lunes Host LLC (Pterodactyl style)                      ║
@@ -165,8 +165,8 @@ def save_json_file(file_path, data):
 # =============================================================================
 def load_master_config():
     default_config = {
-        'master_username': 'COMANDER_ADMIN',
-        'master_password_hash': hashlib.sha256('COMANDER_VPS_2025'.encode()).hexdigest(),
+        'master_username': 'Afroto_ADMIN',
+        'master_password_hash': hashlib.sha256('Afroto_VPS_2026'.encode()).hexdigest(),
         'port': 3178,
         'main_file': 'main.py'
     }
@@ -181,7 +181,7 @@ def load_master_config():
     return cfg
 
 MASTER_CONFIG        = load_master_config()
-MASTER_USERNAME      = MASTER_CONFIG.get('master_username', 'COMANDER_ADMIN')
+MASTER_USERNAME      = MASTER_CONFIG.get('master_username', 'Afroto_ADMIN')
 MASTER_PASSWORD_HASH = MASTER_CONFIG.get('master_password_hash')
 SERVER_START_TIME    = time.time()
 
@@ -201,13 +201,13 @@ init_json_file(PORTS_FILE, {'ports': []})
 init_json_file(ACTIVITY_FILE, {'events': []})
 
 # تهيئة ملفات المالك
-init_json_file(OWNER_CONFIG_FILE, {'telegram_token': '', 'telegram_owner_id': '', 'bot_linked': False, 'panel_name': 'COMANDER VPS BOT', 'welcome_msg': 'مرحباً بك في لوحة التحكم'})
+init_json_file(OWNER_CONFIG_FILE, {'telegram_token': '', 'telegram_owner_id': '', 'bot_linked': False, 'panel_name': 'Afroto VPS BOT', 'welcome_msg': 'مرحباً بك في لوحة التحكم'})
 init_json_file(MAINTENANCE_FILE, {'enabled': False, 'message': 'الموقع تحت الصيانة، يرجى المحاولة لاحقاً'})
 init_json_file(BOT_STATS_FILE, {'total_users': 0, 'total_servers': 0, 'active_bots': 0, 'zip_files': 0, 'last_updated': ''})
 init_json_file(ANNOUNCE_FILE, {'list': []})
 
 def load_owner_config():
-    default = {'telegram_token': '', 'telegram_owner_id': '', 'bot_linked': False, 'panel_name': 'COMANDER VPS BOT', 'welcome_msg': 'مرحباً بك في لوحة التحكم'}
+    default = {'telegram_token': '', 'telegram_owner_id': '', 'bot_linked': False, 'panel_name': 'Afroto VPS BOT', 'welcome_msg': 'مرحباً بك في لوحة التحكم'}
     cfg = load_json_file(OWNER_CONFIG_FILE, default)
     for k, v in default.items():
         cfg.setdefault(k, v)
@@ -237,7 +237,7 @@ MAINTENANCE_TEMPLATE = r'''
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>صيانة - COMANDER VPS BOT</title>
+<title>صيانة - Afroto VPS BOT</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:"Inter","Segoe UI",sans-serif}
 body{background:#1f2933;color:#d6dde3;min-height:100vh;display:flex;align-items:center;justify-content:center}
@@ -259,7 +259,7 @@ body{background:#1f2933;color:#d6dde3;min-height:100vh;display:flex;align-items:
   <div class="maint-title">صيانة مجدولة</div>
   <div class="maint-sub pulse">🔧 Under Maintenance</div>
   <div class="maint-msg">{{ message }}</div>
-  <div class="maint-footer">جميع الحقوق محفوظة &copy; COMANDER VPS BOT</div>
+  <div class="maint-footer">جميع الحقوق محفوظة &copy; Afroto VPS BOT</div>
 </div>
 </body>
 </html>
@@ -649,7 +649,7 @@ AUTH_TEMPLATE = r'''
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>COMANDER VPS BOT — Access Panel</title>
+<title>Afroto VPS BOT — Access Panel</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter','Segoe UI',Tahoma,sans-serif}
 html,body{height:100%}
@@ -754,7 +754,7 @@ body::after{
   <img class="profile-avatar" src="https://g.top4top.io/s_3781e6bx47.jpg" alt="Avatar" onerror="this.style.display='none'">
   <div class="brand-wrap">
   <div class="brand">
-    <h1>COMANDER VPS BOT<span class="accent">LLC</span></h1>
+    <h1>Afroto VPS BOT<span class="accent">LLC</span></h1>
     <p>Ultimate Server Management</p>
   </div>
   
@@ -865,7 +865,7 @@ def get_html_template(is_master, username=None):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>COMANDER VPS BOT — Server Panel</title>
+<title>Afroto VPS BOT — Server Panel</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter','Segoe UI',sans-serif}
 html,body{background:#1f2933;color:#d6dde3;min-height:100vh}
@@ -1223,7 +1223,7 @@ html,body{background:#1f2933;color:#d6dde3;min-height:100vh}
 
 <!-- ===== TOPBAR ===== -->
 <div class="topbar">
-  <div class="brand">COMANDER VPS BOT<span class="lc">LLC</span></div>
+  <div class="brand">Afroto VPS BOT<span class="lc">LLC</span></div>
   <div class="icons">
     <button class="ic" onclick="loadSearch()" title="Search">🔍</button>
     <button class="ic" onclick="openServersModal()" title="Servers">🗂</button>
@@ -1301,13 +1301,13 @@ html,body{background:#1f2933;color:#d6dde3;min-height:100vh}
     <a href="https://t.me/Xcomaanderx" target="_blank" style="text-decoration:none">
       <div class="stat-card" style="border-left-color:#29c7d3;cursor:pointer;text-align:center;padding:12px">
         <div class="lbl">👨‍💻 Developer</div>
-        <div class="val" style="font-size:13px;color:#29c7d3">@Xcomaanderx</div>
+        <div class="val" style="font-size:13px;color:#29c7d3">@AfrotoXxX</div>
       </div>
     </a>
     <a href="https://t.me/Notfound_Comander" target="_blank" style="text-decoration:none">
       <div class="stat-card" style="border-left-color:#f6b73c;cursor:pointer;text-align:center;padding:12px">
         <div class="lbl">📢 Channel</div>
-        <div class="val" style="font-size:13px;color:#f6b73c">@Xcomaanderx</div>
+        <div class="val" style="font-size:13px;color:#f6b73c">@AfrotoXxX</div>
       </div>
     </a>
   </div>
@@ -1717,7 +1717,7 @@ html,body{background:#1f2933;color:#d6dde3;min-height:100vh}
     <div class="section-body">
       <div class="field-block">
         <label>Panel Name</label>
-        <input id="panel-name-inp" placeholder="COMANDER VPS BOT">
+        <input id="panel-name-inp" placeholder="Afroto VPS BOT">
       </div>
       <div class="field-block">
         <label>Welcome Message</label>
@@ -3863,7 +3863,7 @@ def run_extra_port(port, note=""):
         sub = _F(f"sub_{port}")
         @sub.route('/')
         def _h():
-            return f"<h1 style='font-family:sans-serif;color:#29c7d3;background:#1f2933;padding:40px;text-align:center'>COMANDER VPS BOT — Port {port}</h1><p style='color:#9aa9b3;text-align:center'>{html.escape(note)}</p><p style='text-align:center'><a style='color:#2f6fed' href='/'>Open user app here</a></p>"
+            return f"<h1 style='font-family:sans-serif;color:#29c7d3;background:#1f2933;padding:40px;text-align:center'>Afroto VPS BOT — Port {port}</h1><p style='color:#9aa9b3;text-align:center'>{html.escape(note)}</p><p style='text-align:center'><a style='color:#2f6fed' href='/'>Open user app here</a></p>"
         sub.run(host='0.0.0.0', port=port, debug=False, threaded=True, use_reloader=False)
     except Exception as e:
         print(f"[port {port}] failed: {e}")
@@ -3882,8 +3882,8 @@ if __name__ == '__main__':
     print(r"""
 ╔══════════════════════════════════════════════════════════════════╗
 ║                                                                  ║
-║   🔥  COMANDER VPS BOT — Lunes Host LLC Style Panel 🔥               ║
-║   # COMANDER_VPS_BOT                                                 ║
+║   🔥  Afroto VPS BOT — Lunes Host LLC Style Panel 🔥               ║
+║   # Afroto_VPS_BOT                                                 ║
 ║                                                                  ║
 ║   Master  : {mu:<48} ║
 ║                                                                  ║
@@ -3895,6 +3895,6 @@ if __name__ == '__main__':
 
     port = int(os.environ.get('PORT', MASTER_CONFIG.get('port') or 3178))
     print(f"🌐 Panel: http://0.0.0.0:{port}")
-    print(f"   Login: {MASTER_USERNAME} / COMANDER_VPS_2025 (default)")
+    print(f"   Login: {MASTER_USERNAME} / Afroto_VPS_2025 (default)")
     print(f"   New users can register via the Register tab!")
     app.run(host='0.0.0.0', port=port, debug=False, threaded=True)
